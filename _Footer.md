@@ -1,0 +1,1 @@
+Esta wiki se genera a partir de [docs/](https://github.com/nonodev96/THUMDER/tree/dev/docs): los cambios se hacen allí. | This wiki is generated from [docs/](https://github.com/nonodev96/THUMDER/tree/dev/docs): changes are made there.
